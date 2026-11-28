@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "cpqpd: Optical-lever force reconstruction for tilted AFM cantilevers"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - alias: wwwwwwall
+repository-code: "https://github.com/wwwwwwall/afm-cp-qpd"
+url: "https://github.com/wwwwwwall/afm-cp-qpd"
+license: MIT
+version: "0.1.0"
+date-released: "2026-11-28"
+keywords:
+  - AFM
+  - lateral force microscopy
+  - cantilever
+  - quadrant photodiode
+  - Foppl-von Karman
+  - curvature potential
+  - wedge calibration
+references:
+  - type: article
+    title: "Curvature Potential Formulation for Thin Elastic Sheets"
+    authors:
+      - family-names: Cohen
+        given-names: Yael
+      - family-names: Pandey
+        given-names: Animesh
+      - family-names: Zhang
+        given-names: Yafei
+      - family-names: Maor
+        given-names: Cy
+      - family-names: Moshe
+        given-names: Michael
+    journal: "Physical Review Letters"
+    volume: 137
+    year: 2026
+    doi: "10.1103/kmfj-zd9v"

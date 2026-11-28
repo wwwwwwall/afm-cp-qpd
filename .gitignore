@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Regenerated research outputs (only the curated calibration files are tracked)
+reproducibility/results/*
+!reproducibility/results/stage3/
+reproducibility/results/stage3/*
+!reproducibility/results/stage3/linear_compliance_standard.npz
+!reproducibility/results/stage3/linear_compliance_thin.npz
+!reproducibility/results/stage4/
+reproducibility/results/stage4/*
+!reproducibility/results/stage4/compact_standard.json
+!reproducibility/results/stage4/compact_thin.json
+reproducibility/figures/
+reproducibility/docs/
+reproducibility/manuscript/
+
+# Never commit copyrighted source papers
+*.pdf
+!docs/images/*.pdf

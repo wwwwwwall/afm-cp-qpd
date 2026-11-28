@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpqpd"
+version = "0.1.0"
+description = "Optical-lever force reconstruction for tilted AFM cantilevers: curvature-potential reduction, space-fixed beam tracing, finite-aperture QPD and an independent nonlinear FvK plate benchmark."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "wwwwwwall" }]
+keywords = ["AFM", "lateral force microscopy", "cantilever", "quadrant photodiode", "Foppl-von Karman", "curvature potential", "wedge calibration"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+]
+
+[project.urls]
+Homepage = "https://github.com/wwwwwwall/afm-cp-qpd"
+Repository = "https://github.com/wwwwwwall/afm-cp-qpd"
+Issues = "https://github.com/wwwwwwall/afm-cp-qpd/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+repro = ["matplotlib>=3.9", "pypdf>=6.0", "threadpoolctl>=3.5"]
+
+[project.scripts]
+cpqpd-analyze = "cpqpd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "reproducibility/tests"]

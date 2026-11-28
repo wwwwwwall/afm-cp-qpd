@@ -1,0 +1,15 @@
+{
+  "description": "CONFIGURATION EXAMPLE ONLY: replace with measured probe, optics and electronics calibration. No hardware observations are included.",
+  "geometry": {"length": 0.00015, "width": 0.00003, "thickness": 0.000001, "young_3d": 169000000000, "poisson": 0.22, "mount_deg": 12},
+  "tip_height_m": 0.00001,
+  "laser_x": 0.4,
+  "laser_y": 0.04,
+  "optics": {"distance": 0.03, "waist": 0.0005, "gain": 1, "roll_deg": 3, "aperture_half_width": 0.0015, "quadrant_gap": 0.00003},
+  "wedge_angle_deg": 15,
+  "thermal_preload_N": 0,
+  "voltage_offset_V": [0, 0],
+  "normalized_signal_per_volt": [[1, 0], [0, 1]],
+  "signal_noise_std": [0.00001, 0.00001],
+  "moment_convention": "cross_product",
+  "refinement": {"anticlastic": true, "inplane_bending": true, "root_layer": "smooth", "shear_torsion_coupling": true, "compliance": null}
+}
